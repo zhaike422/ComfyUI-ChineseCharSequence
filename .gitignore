@@ -1,0 +1,17 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 运行状态（每台机器各自生成，不进仓库）
+state.json
+state.json.tmp
+
+# 虚拟环境 / 编辑器 / 系统文件
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
